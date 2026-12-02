@@ -1290,7 +1290,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .market-mchd .mchd-summary-v2 small { display: block; margin-top: 8px; font-size: 12px; }
 .market-mchd .mchd-summary-v2 .mchd-kpi-change { color: var(--navy); font-weight: 500; }
 .market-mchd .mchd-ranking-head { display: flex; justify-content: flex-end; margin-bottom: 8px; }
-.market-mchd .mchd-ranking-scroll { overflow-x: auto; }
+.market-mchd .mchd-ranking-scroll { position: relative; overflow-x: auto; }
 .market-mchd .mchd-ranking-table :is(th,td) { width: auto; }
 .market-mchd .mchd-ranking-table :is(th,td):nth-child(2) { text-align: left; }
 .market-mchd .mchd-ranking-table td { padding: 5px 10px; font-size: 14px; line-height: 1.25; }

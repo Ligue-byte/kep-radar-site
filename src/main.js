@@ -520,7 +520,7 @@ function renderProductsV2(competitor, className = '') {
       const hasDetails = offer.tariffs?.length > 0;
       const [costLabel, ...costValue] = offer.price.split(':');
       const priceTooltip = renderPriceInfo(offer, `Условия цены «${offer.title}»`);
-      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${inlineInfo(esc(costValue.join(':').trim()), priceTooltip)}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${textWithInfo(offer.title, offer.titleInfo?.text ? info(offer.titleInfo.text, offer.titleInfo.ariaLabel ?? 'Пояснение продукта') : '')}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${inlineInfo(esc(costValue.join(':').trim()), priceTooltip)}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
@@ -821,12 +821,13 @@ function renderCompetitorLogo(logo) {
 }
 
 function renderGrowthRows(items) {
-  const values = items.map((item) => item.value);
+  const values = items.map((item) => item.value).filter(Number.isFinite);
   const min = Math.min(0, ...values);
   const max = Math.max(0, ...values);
   const span = max - min || 1;
   const zero = -min / span * 100;
   return items.map((item) => {
+    if (!Number.isFinite(item.value)) return `<div class="growth-row ${esc(item.id)} is-missing"><p>${esc(item.label)}</p><div class="growth-track" style="--growth-zero:${zero}%"></div><b>${esc(item.display ?? 'Нет данных')}</b></div>`;
     const left = (Math.min(0, item.value) - min) / span * 100;
     const width = Math.abs(item.value) / span * 100;
     return `<div class="growth-row ${esc(item.id)}${item.value < 0 ? ' is-negative' : ''}"><p>${esc(item.label)}</p><div class="growth-track" style="--growth-zero:${zero}%"><i style="left:${left}%;width:${width}%"></i></div><b>${esc(item.display)}</b></div>`;
