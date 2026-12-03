@@ -1,0 +1,598 @@
+{
+  "id": "2026-12-03-approved",
+  "reportingMonth": "2026-11",
+  "statisticsPeriod": "2026-01-01/2026-10-31",
+  "eventsCheckedThrough": "2026-12-03",
+  "sourceHead": "1053f91",
+  "approvalIds": [
+    "MA-20261202-PERIODS:v2 (direct methodology approval03.12)",
+    "MA-20261202-TBANK-DATE:v1",
+    "MA-20261202-CONCLUSION-4:v1",
+    "MA-20261202-DEMOGRAPHY-legalEntities:v1.1",
+    "MA-20261202-DEMOGRAPHY-entrepreneursAndFarms:v1.1",
+    "MA-20261202-DEMOGRAPHY-PERIOD:v1",
+    "MA-20261202-ARCHIVE-ARB:v1",
+    "MA-20261202-ARCHIVE-NOTARIES:v1",
+    "MA-20261202-GOSKEY:v1",
+    "publication-period-selector:approved03.12"
+  ],
+  "scope": "Previously approved content only. New prices, promotions, facts and rewritten review versions remain pending.",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "index.html",
+      "size": 622,
+      "sha256": "62efbb5c48692cc98d0c745c4dfbafbd7059dd1c79d65bb7fa53923067638bfb",
+      "gitSha": "fa0cd42d8cd5febffbab2eb298953f7607594abe"
+    },
+    {
+      "path": "publications/2026-09/.nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "publications/2026-09/index.html",
+      "size": 1127,
+      "sha256": "c32a42029ae06e42d9c4f430e8c999d500cb48c1b3cdb11a3023866de48c169b",
+      "gitSha": "5f7f8db18599b490f8f69b079010ea6e21f6400b"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-10-29.html",
+      "size": 19607,
+      "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27",
+      "gitSha": "390367d0475689b732833b470422dddec8aea142"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-01.html",
+      "size": 13099,
+      "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6",
+      "gitSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d",
+      "gitSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-28.html",
+      "size": 10694,
+      "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0",
+      "gitSha": "7503d4748d63bae69886a74addb038e1a0047b9f"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed",
+      "gitSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58",
+      "gitSha": "e786d286abf521eb9ec7dcad64f412c238863355"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9",
+      "gitSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c",
+      "gitSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425",
+      "gitSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5",
+      "gitSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d",
+      "gitSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f",
+      "gitSha": "fcb84359047b301e82b2e17458b563b953073d31"
+    },
+    {
+      "path": "publications/2026-09/src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1",
+      "gitSha": "c4481817cd8c588d64920f7ae540115debdd6602"
+    },
+    {
+      "path": "publications/2026-09/src/data/comparison.js",
+      "size": 18751,
+      "sha256": "d7c18e06d157e6285e98f85928ea70f5afc76f498859b52ce41b449ece45e0ff",
+      "gitSha": "66c68fe7f911d2e3e80de79ee37d19f7a408357a"
+    },
+    {
+      "path": "publications/2026-09/src/data/competitors.js",
+      "size": 241247,
+      "sha256": "5a252bc42602f892b171b93217551eb4224f106141c896b73114c55e5a6839f2",
+      "gitSha": "ef010e851872892bfa940d83f2eb844040d3410d"
+    },
+    {
+      "path": "publications/2026-09/src/data/kontur.js",
+      "size": 72918,
+      "sha256": "1ecfda2eec7ee83e4e1793174aca13460d1c78c1fb50e2affe92214d77a25938",
+      "gitSha": "4cb37afab72b10687d718819f644329991b79ed0"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658",
+      "gitSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-periods.js",
+      "size": 102389,
+      "sha256": "461fdab35e66620a50d6aff16001a645b2413788f9492e2f766f8591747450cd",
+      "gitSha": "48a30452bdcae9e604a9d69f71682948140ffbbe"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-signals.js",
+      "size": 153953,
+      "sha256": "e82a3998537c5fb81eca9f6d13869e0d86a11b86412b421b41ae537bd5f4b870",
+      "gitSha": "7b86e33df228efd507446059c41a7d88ded0360a"
+    },
+    {
+      "path": "publications/2026-09/src/data/market.js",
+      "size": 36342,
+      "sha256": "0a7d1c4be4157450916389a1b3ddd262d1d3006b7f76fe9921a99ff1e3bd534c",
+      "gitSha": "9e2db4fad19f31967a8430367689cff0ff356d39"
+    },
+    {
+      "path": "publications/2026-09/src/main.js",
+      "size": 112263,
+      "sha256": "0f0d19235f7a87305fa967aec160df5cd3a1b330936e8e2fb3288f5704ab6390",
+      "gitSha": "d448583d06994ce17d7d8664f5b9558320dc386e"
+    },
+    {
+      "path": "publications/2026-09/src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572",
+      "gitSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15"
+    },
+    {
+      "path": "publications/2026-09/src/market-periods.js",
+      "size": 31840,
+      "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c",
+      "gitSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0"
+    },
+    {
+      "path": "publications/2026-09/src/market-signals.js",
+      "size": 12822,
+      "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346",
+      "gitSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3"
+    },
+    {
+      "path": "publications/2026-09/src/styles.css",
+      "size": 114156,
+      "sha256": "8ffa3b79d9c463be4a030af00167424e9d506b4a142ebf07582bde0c3ac3b3e3",
+      "gitSha": "704726bbbee3aa86aa6578223cd531410e482bd6"
+    },
+    {
+      "path": "publications/2026-09/src/xlsx.js",
+      "size": 13378,
+      "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f",
+      "gitSha": "17c050ba323e55bf7d85ecd64a313724762bffa2"
+    },
+    {
+      "path": "publications/2026-10/.nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "publications/2026-10/index.html",
+      "size": 1127,
+      "sha256": "e892e3ba78998288f3ff4a32bcc825b07bd74df5eab25cb8ae5a26d34e7f7d0b",
+      "gitSha": "ebbf90fbc2961cb1d168a41174b2bd757d845d27"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-10-29.html",
+      "size": 19607,
+      "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27",
+      "gitSha": "390367d0475689b732833b470422dddec8aea142"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-01.html",
+      "size": 13099,
+      "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6",
+      "gitSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d",
+      "gitSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-28.html",
+      "size": 10694,
+      "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0",
+      "gitSha": "7503d4748d63bae69886a74addb038e1a0047b9f"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01-all-pages.html",
+      "size": 37349,
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991",
+      "gitSha": "cadc21688290fa578cdce2faa976c976d38e37f1"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01.html",
+      "size": 21674,
+      "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25",
+      "gitSha": "0af32cb680bd3f0d5c781371c674b2e38ab2f41c"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed",
+      "gitSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58",
+      "gitSha": "e786d286abf521eb9ec7dcad64f412c238863355"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9",
+      "gitSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c",
+      "gitSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425",
+      "gitSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5",
+      "gitSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d",
+      "gitSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f",
+      "gitSha": "fcb84359047b301e82b2e17458b563b953073d31"
+    },
+    {
+      "path": "publications/2026-10/src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1",
+      "gitSha": "c4481817cd8c588d64920f7ae540115debdd6602"
+    },
+    {
+      "path": "publications/2026-10/src/data/comparison.js",
+      "size": 18754,
+      "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f",
+      "gitSha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e"
+    },
+    {
+      "path": "publications/2026-10/src/data/competitors.js",
+      "size": 249728,
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b",
+      "gitSha": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2"
+    },
+    {
+      "path": "publications/2026-10/src/data/kontur.js",
+      "size": 82065,
+      "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95",
+      "gitSha": "873f64128892f3e93b8ac2dfcb280d0b5232a17a"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658",
+      "gitSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-periods.js",
+      "size": 106103,
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32",
+      "gitSha": "819438c1c89328de8d93d26cc6ab56e7012b6165"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-signals.js",
+      "size": 181334,
+      "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7",
+      "gitSha": "c551cc8bb26e8799ebadd371a6fb060179b45b8d"
+    },
+    {
+      "path": "publications/2026-10/src/data/market.js",
+      "size": 37092,
+      "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471",
+      "gitSha": "16ff6d6e0460b15c9a5444fc87802e6f442d9e88"
+    },
+    {
+      "path": "publications/2026-10/src/main.js",
+      "size": 131292,
+      "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f",
+      "gitSha": "47bf1460e626e42868325a865edcd57077c7200c"
+    },
+    {
+      "path": "publications/2026-10/src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572",
+      "gitSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15"
+    },
+    {
+      "path": "publications/2026-10/src/market-periods.js",
+      "size": 31840,
+      "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c",
+      "gitSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0"
+    },
+    {
+      "path": "publications/2026-10/src/market-signals.js",
+      "size": 12822,
+      "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346",
+      "gitSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3"
+    },
+    {
+      "path": "publications/2026-10/src/styles.css",
+      "size": 112843,
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871",
+      "gitSha": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8"
+    },
+    {
+      "path": "publications/2026-10/src/xlsx.js",
+      "size": 13378,
+      "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f",
+      "gitSha": "17c050ba323e55bf7d85ecd64a313724762bffa2"
+    },
+    {
+      "path": "publications/catalog.json",
+      "size": 14157,
+      "sha256": "f050dd904f88c138f8c0da866e006546d1dbe0e0b85740e84e667b368291714a",
+      "gitSha": "9ac419e0b664b7e85ed2c5177e5ee7a38ccb3a79"
+    },
+    {
+      "path": "reviews/2026-10-29.html",
+      "size": 19608,
+      "sha256": "1a0085fb06a15ffc43fbc37e4c3cdc49be9ec80f52f19c631a77a1819e0bfa10",
+      "gitSha": "9cd2a74ba3df8db6bb79a731781aac15cbd62a0f"
+    },
+    {
+      "path": "reviews/2026-11-01.html",
+      "size": 13100,
+      "sha256": "9bb0297697dfa14440dafec27800b38603488686fcdce0ab42e4f8fa2ace5fb3",
+      "gitSha": "c45f8871419479f7ab02c09954ea2bb9c59b7d80"
+    },
+    {
+      "path": "reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d",
+      "gitSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585"
+    },
+    {
+      "path": "reviews/2026-11-28.html",
+      "size": 10696,
+      "sha256": "fb847220451bdf384c0f1ffc991c88265927e62a6dd0f24e28b8bd3c2e9eb6a1",
+      "gitSha": "b846ef6a39e3046c97503372288fd6a3584132c5"
+    },
+    {
+      "path": "reviews/2026-12-01-all-pages.html",
+      "size": 37349,
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991",
+      "gitSha": "cadc21688290fa578cdce2faa976c976d38e37f1"
+    },
+    {
+      "path": "reviews/2026-12-01.html",
+      "size": 21674,
+      "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25",
+      "gitSha": "0af32cb680bd3f0d5c781371c674b2e38ab2f41c"
+    },
+    {
+      "path": "reviews/2026-12-03.html",
+      "size": 11450,
+      "sha256": "1959b51c5c0a5b0a9de5c81a906ac0bbdd87f78b5ea37bc2e468338495d4adbf",
+      "gitSha": "86e169ad404945b5fe6c7e96bffc71ff86ecdea1"
+    },
+    {
+      "path": "reviews/mchd/index.html",
+      "size": 1090252,
+      "sha256": "12d2fd6281ca02fd870b54c91b4dbe0762df040ce608f8f8fd26dc480ed50121",
+      "gitSha": "6597f49ca4e968a08fbf6a3b8869c0c15d68a3de"
+    },
+    {
+      "path": "reviews/mchd/preview.css",
+      "size": 2768,
+      "sha256": "18698ea382dd1ae0ed654eb8bdb3c38f1cd5379139396c8249fdecec65599f62",
+      "gitSha": "0e6a1a66b84fd15232695c9dd89ee9e6ffea17b7"
+    },
+    {
+      "path": "reviews/mchd/preview.js",
+      "size": 10667,
+      "sha256": "8535c61ac1ce6f51ad84e597837aaf71491c8c7fe1f16e0f48171a6ebc610af9",
+      "gitSha": "a7d825e083a7059cfe78611f3d82e8d5140044cf"
+    },
+    {
+      "path": "src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed",
+      "gitSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec"
+    },
+    {
+      "path": "src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58",
+      "gitSha": "e786d286abf521eb9ec7dcad64f412c238863355"
+    },
+    {
+      "path": "src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9",
+      "gitSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c"
+    },
+    {
+      "path": "src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c",
+      "gitSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1"
+    },
+    {
+      "path": "src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425",
+      "gitSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825"
+    },
+    {
+      "path": "src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5",
+      "gitSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff"
+    },
+    {
+      "path": "src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d",
+      "gitSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c"
+    },
+    {
+      "path": "src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f",
+      "gitSha": "fcb84359047b301e82b2e17458b563b953073d31"
+    },
+    {
+      "path": "src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1",
+      "gitSha": "c4481817cd8c588d64920f7ae540115debdd6602"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "size": 18754,
+      "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f",
+      "gitSha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "size": 249728,
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b",
+      "gitSha": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "size": 82065,
+      "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95",
+      "gitSha": "873f64128892f3e93b8ac2dfcb280d0b5232a17a"
+    },
+    {
+      "path": "src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658",
+      "gitSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "size": 106103,
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32",
+      "gitSha": "819438c1c89328de8d93d26cc6ab56e7012b6165"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "size": 184366,
+      "sha256": "00c27e41b4cead0b6c21d43760ef03fee2d79b618e013063ef5e8dc828e7e0b4",
+      "gitSha": "31a355719d98faaa2862f9577af83641264b8ae7"
+    },
+    {
+      "path": "src/data/market.js",
+      "size": 37746,
+      "sha256": "61c8de10e6b388f6b35e1dab50341804444a10d41ae25fa7347ab6da4988b2e4",
+      "gitSha": "8913282dbc86c60dd14cadcf319b7cc546b36165"
+    },
+    {
+      "path": "src/main.js",
+      "size": 131292,
+      "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f",
+      "gitSha": "47bf1460e626e42868325a865edcd57077c7200c"
+    },
+    {
+      "path": "src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572",
+      "gitSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15"
+    },
+    {
+      "path": "src/market-periods.js",
+      "size": 31740,
+      "sha256": "f8d3cb09ef9856c10eb46a8281612416abc6da4766cb6605c43a5ebd9ab067c9",
+      "gitSha": "d9641dec3b10b08f2a656f5e08f6075f3a4a4444"
+    },
+    {
+      "path": "src/market-signals.js",
+      "size": 12822,
+      "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346",
+      "gitSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3"
+    },
+    {
+      "path": "src/publication-history-bootstrap.js",
+      "size": 744,
+      "sha256": "c40fd4cab4f30d58dcb5c58971795fb20d298b2fa7dd3c6556a2839d9dcb7913",
+      "gitSha": "4525a66de97fa3b28bf5d91d640a0871505ae991"
+    },
+    {
+      "path": "src/publication-history.css",
+      "size": 1768,
+      "sha256": "dd59f5682146180fe6f4467d01e3f16e67e533ce534120aa8d56283ecc128a53",
+      "gitSha": "b395704ef63aa3915b14858286ab5d997fe8c61b"
+    },
+    {
+      "path": "src/publication-history.js",
+      "size": 5304,
+      "sha256": "72a1dedae544bc1ffdbc05b3a4e0ed2cf4b6a335c8379cbd6ac6fdcaa280a957",
+      "gitSha": "a31f4d917f6763501f13554a5fff65fd762bad84"
+    },
+    {
+      "path": "src/styles.css",
+      "size": 112843,
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871",
+      "gitSha": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8"
+    },
+    {
+      "path": "src/xlsx.js",
+      "size": 13201,
+      "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f",
+      "gitSha": "f1773fd8ec9d91ce6e7adcfb13e733dc455fbe2f"
+    }
+  ]
+}

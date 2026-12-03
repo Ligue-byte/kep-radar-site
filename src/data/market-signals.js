@@ -1,15 +1,14 @@
-// Generated from research/market/signals/registry-2026-12-02-approved.json; do not edit factual content here.
+// Generated from research/market/signals/registry-2026-12-03-approved.json; do not edit factual content here.
 export const marketSignalsData = {
   "schemaVersion": 1,
   "edition": "2026-12",
-  "reviewedAt": "2026-12-02",
+  "reviewedAt": "2026-12-03",
   "currentIds": [
     "epd-mandatory-2026",
     "tbank-top10-october-2026",
-    "arb-hr-edi-draft",
     "mchd-unified-2027",
     "sfr-key-usage",
-    "fns-trusted-notaries"
+    "diadoc-goskey-2026-11"
   ],
   "legacyEdition": {
     "id": "2026-08",
@@ -351,6 +350,12 @@ export const marketSignalsData = {
         {
           "date": "2026-11-05",
           "text": "Уточнены формулировки карточки; сохранены предыдущие версии и источники."
+        },
+        {
+          "date": "2026-12-03",
+          "action": "removed-from-current",
+          "reason": "Перенести карточку «ФНС добавила доверенное лицо для выдачи КЭП нотариусам» из текущей подборки в «Все события». Сохранить текст, источники и значимые даты.",
+          "approvalId": "MA-20261202-ARCHIVE-NOTARIES"
         }
       ],
       "milestones": [
@@ -406,6 +411,12 @@ export const marketSignalsData = {
         {
           "date": "2026-11-05",
           "text": "Событие включено в подборку Market по итогам сверки с каналом."
+        },
+        {
+          "date": "2026-12-03",
+          "action": "removed-from-current",
+          "reason": "Перенести карточку «Ассоциация российских банков предложила доработать правила подписания кадровых документов» из текущей подборки в «Все события». Сохранить текст, источники и значимые даты.",
+          "approvalId": "MA-20261202-ARCHIVE-ARB"
         }
       ]
     },
@@ -502,7 +513,7 @@ export const marketSignalsData = {
       "id": "tbank-top10-october-2026",
       "type": "competitor",
       "publishedAt": "2026-11-11",
-      "status": "ЯНВАРЬ–ОКТЯБРЬ 2026",
+      "status": "Янв–окт 2026",
       "title": "Т-Банк вошёл в топ-10 УЦ по выпуску КЭП",
       "description": "В рейтинге отдельных УЦ за январь–октябрь 2026 года Т-Банк занял десятую строку: 305 тыс. выпущенных КЭП. Основание, входившее в десятку за январь–сентябрь, в новом списке отсутствует.",
       "details": [
@@ -530,7 +541,8 @@ export const marketSignalsData = {
       "verification": "approved_primary_source_review",
       "filterDates": [
         "2026-10"
-      ]
+      ],
+      "displayDate": "Янв–окт 2026"
     },
     {
       "id": "rpn-mchd-representatives-2026",
@@ -566,6 +578,34 @@ export const marketSignalsData = {
       "filterDates": [
         "2026-12-04"
       ]
+    },
+    {
+      "id": "diadoc-goskey-2026-11",
+      "type": "competitor",
+      "publishedAt": "2026-11-12",
+      "status": "12 ноя 2026",
+      "title": "«Госключ» расширяет подписание в Диадоке",
+      "description": "Руководители и ИП могут зарегистрировать организацию в мобильном Диадоке. Физлица и самозанятые могут подписывать полученные документы через «Госключ» в отдельном кабинете; доступны УНЭП и УКЭП.",
+      "meaning": "В поддержанных сценариях бесплатная УКЭП «Госключа» может заменить покупку отдельного коммерческого сертификата. Масштаб такого замещения не измерен.",
+      "details": [
+        "Руководители и ИП могут зарегистрировать организацию в мобильном Диадоке. Физлица и самозанятые могут подписывать полученные документы через «Госключ» в отдельном кабинете; доступны УНЭП и УКЭП.",
+        "В поддержанных сценариях бесплатная УКЭП «Госключа» может заменить покупку отдельного коммерческого сертификата. Масштаб такого замещения не измерен."
+      ],
+      "sources": [
+        {
+          "label": "Контур · 12.11.2026 ↗",
+          "href": "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "action": "added",
+          "approvalId": "MA-20261202-GOSKEY",
+          "version": "v1"
+        }
+      ],
+      "displayDate": "12 ноя 2026"
     }
   ],
   "editions": [

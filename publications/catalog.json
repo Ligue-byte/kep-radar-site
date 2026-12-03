@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "periods": [
+    {
+      "id": "2026-10",
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-10-31",
+      "href": "publications/2026-10/index.html",
+      "previewHref": "outputs/period-previews/2026-10.html",
+      "commit": "79c96947a7beb9c5a003ff8824ebf5791a55929d",
+      "publishedAt": "2026-12-02T09:26:11Z",
+      "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46850886832",
+      "files": [
+        {
+          "path": ".nojekyll",
+          "sourceGitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "index.html",
+          "sourceGitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b",
+          "sha256": "e892e3ba78998288f3ff4a32bcc825b07bd74df5eab25cb8ae5a26d34e7f7d0b"
+        },
+        {
+          "path": "reviews/2026-10-29.html",
+          "sourceGitBlobSha": "390367d0475689b732833b470422dddec8aea142",
+          "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+        },
+        {
+          "path": "reviews/2026-11-01.html",
+          "sourceGitBlobSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158",
+          "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+        },
+        {
+          "path": "reviews/2026-11-09.html",
+          "sourceGitBlobSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585",
+          "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+        },
+        {
+          "path": "reviews/2026-11-28.html",
+          "sourceGitBlobSha": "7503d4748d63bae69886a74addb038e1a0047b9f",
+          "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+        },
+        {
+          "path": "reviews/2026-12-01-all-pages.html",
+          "sourceGitBlobSha": "cadc21688290fa578cdce2faa976c976d38e37f1",
+          "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+        },
+        {
+          "path": "reviews/2026-12-01.html",
+          "sourceGitBlobSha": "0af32cb680bd3f0d5c781371c674b2e38ab2f41c",
+          "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+        },
+        {
+          "path": "src/assets/competitors/astral.png",
+          "sourceGitBlobSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec",
+          "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+        },
+        {
+          "path": "src/assets/competitors/kontur.png",
+          "sourceGitBlobSha": "e786d286abf521eb9ec7dcad64f412c238863355",
+          "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+        },
+        {
+          "path": "src/assets/competitors/kontur.svg",
+          "sourceGitBlobSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c",
+          "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie-normalized.png",
+          "sourceGitBlobSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1",
+          "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie.png",
+          "sourceGitBlobSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825",
+          "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+        },
+        {
+          "path": "src/assets/competitors/taxcom.png",
+          "sourceGitBlobSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff",
+          "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+        },
+        {
+          "path": "src/assets/competitors/tenzor-normalized.png",
+          "sourceGitBlobSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c",
+          "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+        },
+        {
+          "path": "src/assets/competitors/tenzor.png",
+          "sourceGitBlobSha": "fcb84359047b301e82b2e17458b563b953073d31",
+          "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+        },
+        {
+          "path": "src/competitor-events.js",
+          "sourceGitBlobSha": "c4481817cd8c588d64920f7ae540115debdd6602",
+          "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+        },
+        {
+          "path": "src/data/comparison.js",
+          "sourceGitBlobSha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e",
+          "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+        },
+        {
+          "path": "src/data/competitors.js",
+          "sourceGitBlobSha": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2",
+          "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+        },
+        {
+          "path": "src/data/kontur.js",
+          "sourceGitBlobSha": "873f64128892f3e93b8ac2dfcb280d0b5232a17a",
+          "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+        },
+        {
+          "path": "src/data/market-mchd.js",
+          "sourceGitBlobSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94",
+          "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+        },
+        {
+          "path": "src/data/market-periods.js",
+          "sourceGitBlobSha": "819438c1c89328de8d93d26cc6ab56e7012b6165",
+          "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+        },
+        {
+          "path": "src/data/market-signals.js",
+          "sourceGitBlobSha": "c551cc8bb26e8799ebadd371a6fb060179b45b8d",
+          "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+        },
+        {
+          "path": "src/data/market.js",
+          "sourceGitBlobSha": "16ff6d6e0460b15c9a5444fc87802e6f442d9e88",
+          "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471"
+        },
+        {
+          "path": "src/main.js",
+          "sourceGitBlobSha": "47bf1460e626e42868325a865edcd57077c7200c",
+          "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+        },
+        {
+          "path": "src/market-mchd.js",
+          "sourceGitBlobSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15",
+          "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+        },
+        {
+          "path": "src/market-periods.js",
+          "sourceGitBlobSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0",
+          "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+        },
+        {
+          "path": "src/market-signals.js",
+          "sourceGitBlobSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3",
+          "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+        },
+        {
+          "path": "src/styles.css",
+          "sourceGitBlobSha": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8",
+          "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+        },
+        {
+          "path": "src/xlsx.js",
+          "sourceGitBlobSha": "17c050ba323e55bf7d85ecd64a313724762bffa2",
+          "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+        }
+      ]
+    },
+    {
+      "id": "2026-09",
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-09-30",
+      "href": "publications/2026-09/index.html",
+      "previewHref": "outputs/period-previews/2026-09.html",
+      "commit": "6146a34a69524ec7191faaa236b1a6d67b98c07a",
+      "publishedAt": "2026-11-28T14:12:02Z",
+      "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46153378578",
+      "files": [
+        {
+          "path": ".nojekyll",
+          "sourceGitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "index.html",
+          "sourceGitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b",
+          "sha256": "c32a42029ae06e42d9c4f430e8c999d500cb48c1b3cdb11a3023866de48c169b"
+        },
+        {
+          "path": "reviews/2026-10-29.html",
+          "sourceGitBlobSha": "390367d0475689b732833b470422dddec8aea142",
+          "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+        },
+        {
+          "path": "reviews/2026-11-01.html",
+          "sourceGitBlobSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158",
+          "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+        },
+        {
+          "path": "reviews/2026-11-09.html",
+          "sourceGitBlobSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585",
+          "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+        },
+        {
+          "path": "reviews/2026-11-28.html",
+          "sourceGitBlobSha": "7503d4748d63bae69886a74addb038e1a0047b9f",
+          "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+        },
+        {
+          "path": "src/assets/competitors/astral.png",
+          "sourceGitBlobSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec",
+          "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+        },
+        {
+          "path": "src/assets/competitors/kontur.png",
+          "sourceGitBlobSha": "e786d286abf521eb9ec7dcad64f412c238863355",
+          "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+        },
+        {
+          "path": "src/assets/competitors/kontur.svg",
+          "sourceGitBlobSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c",
+          "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie-normalized.png",
+          "sourceGitBlobSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1",
+          "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie.png",
+          "sourceGitBlobSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825",
+          "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+        },
+        {
+          "path": "src/assets/competitors/taxcom.png",
+          "sourceGitBlobSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff",
+          "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+        },
+        {
+          "path": "src/assets/competitors/tenzor-normalized.png",
+          "sourceGitBlobSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c",
+          "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+        },
+        {
+          "path": "src/assets/competitors/tenzor.png",
+          "sourceGitBlobSha": "fcb84359047b301e82b2e17458b563b953073d31",
+          "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+        },
+        {
+          "path": "src/competitor-events.js",
+          "sourceGitBlobSha": "c4481817cd8c588d64920f7ae540115debdd6602",
+          "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+        },
+        {
+          "path": "src/data/comparison.js",
+          "sourceGitBlobSha": "66c68fe7f911d2e3e80de79ee37d19f7a408357a",
+          "sha256": "d7c18e06d157e6285e98f85928ea70f5afc76f498859b52ce41b449ece45e0ff"
+        },
+        {
+          "path": "src/data/competitors.js",
+          "sourceGitBlobSha": "ef010e851872892bfa940d83f2eb844040d3410d",
+          "sha256": "5a252bc42602f892b171b93217551eb4224f106141c896b73114c55e5a6839f2"
+        },
+        {
+          "path": "src/data/kontur.js",
+          "sourceGitBlobSha": "4cb37afab72b10687d718819f644329991b79ed0",
+          "sha256": "1ecfda2eec7ee83e4e1793174aca13460d1c78c1fb50e2affe92214d77a25938"
+        },
+        {
+          "path": "src/data/market-mchd.js",
+          "sourceGitBlobSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94",
+          "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+        },
+        {
+          "path": "src/data/market-periods.js",
+          "sourceGitBlobSha": "48a30452bdcae9e604a9d69f71682948140ffbbe",
+          "sha256": "461fdab35e66620a50d6aff16001a645b2413788f9492e2f766f8591747450cd"
+        },
+        {
+          "path": "src/data/market-signals.js",
+          "sourceGitBlobSha": "7b86e33df228efd507446059c41a7d88ded0360a",
+          "sha256": "e82a3998537c5fb81eca9f6d13869e0d86a11b86412b421b41ae537bd5f4b870"
+        },
+        {
+          "path": "src/data/market.js",
+          "sourceGitBlobSha": "9e2db4fad19f31967a8430367689cff0ff356d39",
+          "sha256": "0a7d1c4be4157450916389a1b3ddd262d1d3006b7f76fe9921a99ff1e3bd534c"
+        },
+        {
+          "path": "src/main.js",
+          "sourceGitBlobSha": "d448583d06994ce17d7d8664f5b9558320dc386e",
+          "sha256": "0f0d19235f7a87305fa967aec160df5cd3a1b330936e8e2fb3288f5704ab6390"
+        },
+        {
+          "path": "src/market-mchd.js",
+          "sourceGitBlobSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15",
+          "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+        },
+        {
+          "path": "src/market-periods.js",
+          "sourceGitBlobSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0",
+          "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+        },
+        {
+          "path": "src/market-signals.js",
+          "sourceGitBlobSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3",
+          "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+        },
+        {
+          "path": "src/styles.css",
+          "sourceGitBlobSha": "704726bbbee3aa86aa6578223cd531410e482bd6",
+          "sha256": "8ffa3b79d9c463be4a030af00167424e9d506b4a142ebf07582bde0c3ac3b3e3"
+        },
+        {
+          "path": "src/xlsx.js",
+          "sourceGitBlobSha": "17c050ba323e55bf7d85ecd64a313724762bffa2",
+          "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+        }
+      ]
+    }
+  ]
+}

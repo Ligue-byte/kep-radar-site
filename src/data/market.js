@@ -394,9 +394,9 @@ export const market = {
       implication: 'В логистике конкуренция УЦ выходит за рамки выпуска сертификата: значение имеет и то, насколько удобно использовать подпись и МЧД при работе с ЭПД.'
     },
     {
-      title: 'Контур лидирует в последнем доступном рейтинге МЧД',
-      fact: 'По данным за июнь у группы СКБ Контур + Сертум-Про — 1,51 млн переданных МЧД, +8,8% между майской и июньской таблицами.',
-      implication: 'Позиция подтверждена на июнь. Оценить её изменение за III квартал по имеющимся данным нельзя.'
+      title: 'Лидерство Контура по МЧД подтверждено на июнь',
+      fact: 'На 21 июня у СКБ Контур + Сертум-Про — 1 506 856 МЧД, переданных на хранение в ЦПРР. Это на 8,8% больше, чем в майской таблице.',
+      implication: 'В проверенной ленте до 2 декабря новой сопоставимой таблицы узлов не найдено. Изменение позиции Контура к октябрю пока оценить нельзя.'
     }
   ],
   demographics: {
@@ -404,10 +404,10 @@ export const market = {
     "indicators": [
       {
         "name": "Юридические лица",
-        "current": "3 058 737",
-        "currentAsOf": "01.10.2026",
-        "change": "−3,4%",
-        "changeLabel": "г/г · к 01.10.2025",
+        "current": "3 045 174",
+        "currentAsOf": "01.11.2026",
+        "change": "−3,8%",
+        "changeLabel": "г/г · к 01.11.2025",
         "points": [
           {
             "date": "01.10.2025",
@@ -432,19 +432,27 @@ export const market = {
               "label": "ФНС России ↗",
               "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur10_26.zip"
             }
+          },
+          {
+            "date": "01.11.2026",
+            "value": "3 045 174",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur11_26.zip"
+            }
           }
         ],
         "source": {
           "label": "ФНС России — исходный отчёт ↗",
-          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur10_26.zip"
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur11_26.zip"
         }
       },
       {
         "name": "ИП и КФХ",
-        "current": "5 071 884",
-        "currentAsOf": "01.10.2026",
-        "change": "+5,8%",
-        "changeLabel": "г/г · к 01.10.2025",
+        "current": "5 113 265",
+        "currentAsOf": "01.11.2026",
+        "change": "+5,9%",
+        "changeLabel": "г/г · к 01.11.2025",
         "points": [
           {
             "date": "01.10.2025",
@@ -469,11 +477,19 @@ export const market = {
               "label": "ФНС России ↗",
               "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip10_26.zip"
             }
+          },
+          {
+            "date": "01.11.2026",
+            "value": "5 113 265",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip11_26.zip"
+            }
           }
         ],
         "source": {
           "label": "ФНС России — исходный отчёт ↗",
-          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip10_26.zip"
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip11_26.zip"
         }
       },
       {
@@ -515,8 +531,8 @@ export const market = {
       }
     ],
     "conclusion": "Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.",
-    "caveat": "Период анализа — январь–сентябрь 2026. ЮЛ и ИП/КФХ показаны на начало следующего дня после окончания периода, НПД — на конец сентября. Это остаток зарегистрированных субъектов, а не количество регистраций за девять месяцев. Динамика — к сопоставимому срезу годом ранее. Самозанятых нельзя суммировать с ЮЛ и ИП: часть плательщиков НПД имеет статус ИП.",
-    "period": "Январь–сентябрь 2026"
+    "caveat": "ЮЛ и ИП/КФХ показаны на 1 ноября, после окончания октября. НПД — на 30 сентября, последний подтверждённый срез. Это число зарегистрированных субъектов на дату, а не новые регистрации за месяц. Динамика — к той же дате годом ранее. Плательщиков НПД нельзя прибавлять к ИП: группы пересекаются.",
+    "period": "ЮЛ и ИП — октябрь · НПД — сентябрь 2026"
   },
   methodology: {
     reading: [

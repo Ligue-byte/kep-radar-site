@@ -1,0 +1,8 @@
+.radar-period-picker{display:inline-flex;position:relative;vertical-align:baseline;line-height:inherit;text-transform:inherit}
+.radar-period-button{display:inline-flex;align-items:center;gap:8px;padding:0;border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;line-height:inherit;cursor:pointer;white-space:nowrap}
+.radar-period-button svg{display:block;width:16px;height:16px;flex-shrink:0;transition:transform .15s}.radar-period-button[aria-expanded=true] svg{transform:rotate(180deg)}
+.radar-period-button:focus-visible,.radar-period-option:focus-visible{outline:2px solid var(--orange,#f36c2e);outline-offset:4px}
+.radar-period-list{position:absolute;z-index:60;left:0;top:calc(100% + 8px);display:grid;align-content:start;grid-auto-rows:max-content;box-sizing:border-box;min-width:190px;width:max-content;max-width:calc(100vw - 40px);max-height:min(170px,calc(100dvh - 180px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px;border:1px solid #dce1e5;border-radius:4px;background:#fff;box-shadow:0 10px 28px #1239551c;text-transform:none;letter-spacing:0;font:400 14px/20px Inter,Arial,sans-serif;color:#123955}
+.radar-period-list[hidden]{display:none!important}.radar-period-option{display:block;width:100%;padding:6px 10px;border:0;border-radius:2px;background:#fff;text-align:left;white-space:nowrap;font:inherit;color:inherit;cursor:pointer}.radar-period-option:hover,.radar-period-option:focus{background:#f4f6f7}.radar-period-option[aria-selected=true]{font-weight:700;background:#edf5f7}.radar-period-option:focus-visible{outline-offset:-2px}
+.radar-period-error{padding:6px 10px;font-size:12px;color:var(--muted,#617484)}
+@media(max-width:600px){.radar-period-button{gap:6px}}
